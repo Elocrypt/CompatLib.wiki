@@ -1,5 +1,3 @@
-# **CompatLib Documentation**
-
 ## **Overview**
 
 CompatLib is designed to streamline mod compatibility by providing a structured approach to detect and manage interactions between various mods. It offers utilities to check for the presence of specific mods and to register compatibility handlers that ensure seamless integration.
