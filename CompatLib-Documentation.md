@@ -200,7 +200,7 @@ CompatLib provides chat commands to retrieve compatibility logs.
 ### **Client Command**
 
 ```text
-/compatlog
+.compatlog
 ```
 - Displays conflict logs in the chat.
 
